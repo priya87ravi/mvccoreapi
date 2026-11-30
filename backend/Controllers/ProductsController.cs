@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using backend.Models;
 using backend.Services;
@@ -16,6 +17,7 @@ public class ProductsController : ControllerBase
     }
 
     [HttpGet]
+    [AllowAnonymous]
     public async Task<ActionResult<List<Product>>> GetProducts()
     {
         return Ok(await _productService.GetAllAsync());
@@ -28,8 +30,9 @@ public class ProductsController : ControllerBase
         return item is null ? NotFound() : Ok(item);
     }
 
-    [HttpPost]
-    public async Task<ActionResult<Product>> CreateProduct([FromBody] Product product)
+   [HttpPost]
+[Authorize] // Requires valid JWT Bearer Token!
+public async Task<ActionResult<Product>> CreateProduct([FromBody] Product product)
     {
         if (string.IsNullOrWhiteSpace(product.Name))
             return BadRequest("Product name is required.");

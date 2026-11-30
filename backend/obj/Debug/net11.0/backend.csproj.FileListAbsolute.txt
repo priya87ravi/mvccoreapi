@@ -45,3 +45,14 @@
 /Users/priyadarshini/Downloads/mvccoreapi/backend/obj/Debug/net11.0/backend.pdb
 /Users/priyadarshini/Downloads/mvccoreapi/backend/obj/Debug/net11.0/backend.genruntimeconfig.cache
 /Users/priyadarshini/Downloads/mvccoreapi/backend/obj/Debug/net11.0/ref/backend.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Data/users.json
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.Bcl.Cryptography.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.IdentityModel.Logging.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.IdentityModel.Protocols.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/Microsoft.IdentityModel.Tokens.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/bin/Debug/net11.0/System.IdentityModel.Tokens.Jwt.dll
+/Users/priyadarshini/Downloads/mvccoreapi/backend/obj/Debug/net11.0/backend.sourcelink.json

@@ -1,14 +1,14 @@
 [
   {
-    "id": 1,
-    "name": "Mechanical Keyboard",
-    "category": "Hardware",
-    "price": 129.00
+    "Id": 2,
+    "Name": "Clean Architecture Handbook",
+    "Category": "Books",
+    "Price": 45.50
   },
   {
-    "id": 2,
-    "name": "Clean Architecture Handbook",
-    "category": "Books",
-    "price": 45.50
+    "Id": 3,
+    "Name": "MVC Core API",
+    "Category": "Software",
+    "Price": 35
   }
 ]
