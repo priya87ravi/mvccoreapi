@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Mechanical Keyboard",
+    "category": "Hardware",
+    "price": 129.00
+  },
+  {
+    "id": 2,
+    "name": "Clean Architecture Handbook",
+    "category": "Books",
+    "price": 45.50
+  }
+]

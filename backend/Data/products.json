@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 2,
+    "Name": "Clean Architecture Handbook",
+    "Category": "Books",
+    "Price": 45.50
+  },
+  {
+    "Id": 3,
+    "Name": "MVC Core API",
+    "Category": "Software",
+    "Price": 35
+  }
+]
