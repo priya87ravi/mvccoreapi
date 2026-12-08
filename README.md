@@ -2,7 +2,7 @@
 
 An ASP.NET Core MVC project with a React, TypeScript and Tailwind front end. It is a work in progress: I am adding APIs, state management and automated tests.
 
-> Live demo: _add a link if it is deployed_
+> Live demo: ..inprogress
 
 ## Current status
 
